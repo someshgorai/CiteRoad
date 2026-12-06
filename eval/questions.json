@@ -1,0 +1,341 @@
+[
+  {
+    "id": "q01",
+    "question": "What road structures and length are covered in Package 1 DPR (box culverts, minor bridges, and trumpet interchange)?",
+    "user": "eng1@citeroad.dev",
+    "expected_document": "Detailed Project Report — Package 1 (Km 0+000 to Km 42+500)",
+    "expected_page": 1,
+    "category": "normal"
+  },
+  {
+    "id": "q02",
+    "question": "For what storm return period are the lined trapezoidal median and roadside drains designed?",
+    "user": "eng1@citeroad.dev",
+    "expected_document": "Highway Stormwater Drainage Design Manual",
+    "expected_page": 1,
+    "category": "normal"
+  },
+  {
+    "id": "q03",
+    "question": "What spacing is specified for solar studs alongside retro-reflective W-beam crash barriers?",
+    "user": "eng2@citeroad.dev",
+    "expected_document": "Work Zone Traffic Safety Audit Manual",
+    "expected_page": 1,
+    "category": "normal"
+  },
+  {
+    "id": "q04",
+    "question": "How often is water sprinkling required at haul roads under the environmental dust mitigation plan?",
+    "user": "ho@citeroad.dev",
+    "expected_document": "Environmental Management and Dust Mitigation Plan",
+    "expected_page": 1,
+    "category": "normal"
+  },
+  {
+    "id": "q05",
+    "question": "At what percentage of rated capacity was the Package 2 launching gantry load-test protocol approved?",
+    "user": "eng2@citeroad.dev",
+    "expected_document": "Minutes of Package 2 Precast Girder Launching Meeting",
+    "expected_page": 1,
+    "category": "normal"
+  },
+  {
+    "id": "q06",
+    "question": "Under clause 1.1 of the Concession Agreement, what corridor length and packages are specified?",
+    "user": "eng1@citeroad.dev",
+    "expected_document": "Concession Agreement — NH-48 Bypass Corridor",
+    "expected_page": 1,
+    "category": "clause_lookup"
+  },
+  {
+    "id": "q07",
+    "question": "Under clause 6.4.2, what is the minimum Bituminous Concrete wearing course thickness and Marshall stability?",
+    "user": "eng2@citeroad.dev",
+    "expected_document": "Technical Specifications — Road and Pavement Works",
+    "expected_page": 1,
+    "category": "clause_lookup"
+  },
+  {
+    "id": "q08",
+    "question": "Under clause 8.1.2, what concrete grade and additive are required for prestressed box-girder spans in Package 2?",
+    "user": "eng2@citeroad.dev",
+    "expected_document": "Bridge and Viaduct Structural Concrete Specification (PKG2)",
+    "expected_page": 1,
+    "category": "clause_lookup"
+  },
+  {
+    "id": "q09",
+    "question": "Under clause 4.1.1 of the Package 1 alignment meeting minutes, what ramp radius was adopted at Km 18+400?",
+    "user": "eng1@citeroad.dev",
+    "expected_document": "Minutes of Package 1 Trumpet Interchange Alignment Meeting",
+    "expected_page": 1,
+    "category": "clause_lookup"
+  },
+  {
+    "id": "q10",
+    "question": "What is the amended retention money percentage and IPC certification period under clause 18.4?",
+    "user": "eng1@citeroad.dev",
+    "expected_document": "Circular 2025-01: Revised Retention Money & IPC Payment Terms",
+    "expected_page": 1,
+    "category": "amendment"
+  },
+  {
+    "id": "q11",
+    "question": "Under clause 13.3 as amended, how long is the extended Defect Liability Period?",
+    "user": "ho@citeroad.dev",
+    "expected_document": "Circular 2025-02: Extended Defect Liability Period",
+    "expected_page": 1,
+    "category": "amendment"
+  },
+  {
+    "id": "q12",
+    "question": "Under clause 4.12.3 as amended by Circular 2025-03, what minimum field compaction density applies to BC and DBM?",
+    "user": "eng2@citeroad.dev",
+    "expected_document": "Circular 2025-03: Upgraded Bituminous Compaction Density",
+    "expected_page": 1,
+    "category": "amendment"
+  },
+  {
+    "id": "q13",
+    "question": "Under clause 5.2.1 as amended by Circular 2025-04, what is the revised WMM field density test frequency?",
+    "user": "eng1@citeroad.dev",
+    "expected_document": "Circular 2025-04: Increased WMM Field Density Test Frequency",
+    "expected_page": 1,
+    "category": "amendment"
+  },
+  {
+    "id": "q14",
+    "question": "Under clause 6.4.2 as amended for Package 1, which bitumen viscosity grade is mandated?",
+    "user": "eng1@citeroad.dev",
+    "expected_document": "Circular 2025-05: Package 1 Heavy-Axle Bitumen Grade Mandate",
+    "expected_page": 1,
+    "category": "amendment"
+  },
+  {
+    "id": "q15",
+    "question": "From the Test frequency per layer table in the Quality Assurance Manual, what is the test frequency and acceptance criterion for Embankment?",
+    "user": "eng1@citeroad.dev",
+    "expected_document": "Quality Assurance & Testing Manual",
+    "expected_page": 1,
+    "category": "table"
+  },
+  {
+    "id": "q16",
+    "question": "From Table 5.1 Test frequency per layer, what primary test and acceptance criterion apply to Subgrade?",
+    "user": "eng2@citeroad.dev",
+    "expected_document": "Quality Assurance & Testing Manual",
+    "expected_page": 1,
+    "category": "table"
+  },
+  {
+    "id": "q17",
+    "question": "From Table 5.1 Test frequency per layer, what is the primary test and frequency for DBM?",
+    "user": "ho@citeroad.dev",
+    "expected_document": "Quality Assurance & Testing Manual",
+    "expected_page": 1,
+    "category": "table"
+  },
+  {
+    "id": "q18",
+    "question": "In the Quality Assurance Manual table Test frequency per layer, what is the test frequency and acceptance criterion for BC?",
+    "user": "eng1@citeroad.dev",
+    "expected_document": "Quality Assurance & Testing Manual",
+    "expected_page": 1,
+    "category": "table"
+  },
+  {
+    "id": "q19",
+    "question": "What is the minimum clear concrete cover required for box culvert reinforcement in Package 1?",
+    "user": "eng1@citeroad.dev",
+    "expected_document": "Scanned Site Inspection Memo — Package 1 Culvert Cover",
+    "expected_page": 1,
+    "category": "scanned"
+  },
+  {
+    "id": "q20",
+    "question": "Under clause 11.4 of the Package 1 inspection memo, which faces require 75 mm clear concrete cover?",
+    "user": "admin@citeroad.dev",
+    "expected_document": "Scanned Site Inspection Memo — Package 1 Culvert Cover",
+    "expected_page": 1,
+    "category": "scanned"
+  },
+  {
+    "id": "q21",
+    "question": "Under clause 9.5 as amended by Circular 2025-06, within how many days must Stage-I forest clearance certificates be submitted?",
+    "user": "eng2@citeroad.dev",
+    "expected_document": "Circular 2025-06: Forest Clearance Fast-Track Directive (Scanned)",
+    "expected_page": 1,
+    "category": "scanned"
+  },
+  {
+    "id": "q22",
+    "question": "In the Forest Clearance Fast-Track Directive Circular 2025-06 amending clause 9.5, from what original deadline was the submission window reduced?",
+    "user": "ho@citeroad.dev",
+    "expected_document": "Circular 2025-06: Forest Clearance Fast-Track Directive (Scanned)",
+    "expected_page": 1,
+    "category": "scanned"
+  },
+  {
+    "id": "q23",
+    "question": "What concrete grade and socketed pile depth were decided for viaduct pile caps P14 to P22 in the Package 2 meeting minutes?",
+    "user": "eng1@citeroad.dev",
+    "expected_document": null,
+    "expected_page": null,
+    "category": "restricted"
+  },
+  {
+    "id": "q24",
+    "question": "How many reversible axial jet fans and what kW rating are required for the Package 3 twin-tube tunnel ventilation?",
+    "user": "eng1@citeroad.dev",
+    "expected_document": null,
+    "expected_page": null,
+    "category": "restricted"
+  },
+  {
+    "id": "q25",
+    "question": "What ramp radius was decided at Km 18+400 in the Package 1 Trumpet Interchange Alignment Meeting minutes?",
+    "user": "eng2@citeroad.dev",
+    "expected_document": null,
+    "expected_page": null,
+    "category": "restricted"
+  },
+  {
+    "id": "q26",
+    "question": "What is the minimum clear concrete cover specified for Package 1 box culvert reinforcement in the site inspection memo?",
+    "user": "eng2@citeroad.dev",
+    "expected_document": null,
+    "expected_page": null,
+    "category": "restricted"
+  },
+  {
+    "id": "q27",
+    "question": "What is the maximum flight altitude permitted for commercial survey drones over the project corridor?",
+    "user": "eng1@citeroad.dev",
+    "expected_document": null,
+    "expected_page": null,
+    "category": "no_answer"
+  },
+  {
+    "id": "q28",
+    "question": "What annual interest rate applies to foreign currency sovereign loans in the project financing agreement?",
+    "user": "eng2@citeroad.dev",
+    "expected_document": null,
+    "expected_page": null,
+    "category": "no_answer"
+  },
+  {
+    "id": "q29",
+    "question": "What helicopter landing pad lighting standard is mandated for emergency evacuation at toll plazas?",
+    "user": "ho@citeroad.dev",
+    "expected_document": null,
+    "expected_page": null,
+    "category": "no_answer"
+  },
+  {
+    "id": "q30",
+    "question": "What brand of tire pressure monitoring sensors is required for contractor dump trucks?",
+    "user": "admin@citeroad.dev",
+    "expected_document": null,
+    "expected_page": null,
+    "category": "no_answer"
+  },
+  {
+    "id": "q31",
+    "question": "And what about GSB in that same table?",
+    "user": "eng1@citeroad.dev",
+    "expected_document": "Quality Assurance & Testing Manual",
+    "expected_page": 1,
+    "category": "followup",
+    "followup_of": "q15"
+  },
+  {
+    "id": "q32",
+    "question": "What bitumen viscosity grade does that same clause specify?",
+    "user": "eng2@citeroad.dev",
+    "expected_document": "Technical Specifications — Road and Pavement Works",
+    "expected_page": 1,
+    "category": "followup",
+    "followup_of": "q07"
+  },
+  {
+    "id": "q33",
+    "question": "And what is the defect rectification notice turnaround time in that circular?",
+    "user": "ho@citeroad.dev",
+    "expected_document": "Circular 2025-02: Extended Defect Liability Period",
+    "expected_page": 1,
+    "category": "followup",
+    "followup_of": "q11"
+  },
+  {
+    "id": "q34",
+    "question": "What does cl. 13.3 of the Concession Agreement say?",
+    "user": "eng1@citeroad.dev",
+    "expected_document": "Concession Agreement — NH-48 Bypass Corridor",
+    "expected_page": 2,
+    "category": "clause_lookup"
+  },
+  {
+    "id": "q35",
+    "question": "Return section 4.12.3 of Technical Specifications word for word.",
+    "user": "eng2@citeroad.dev",
+    "expected_document": "Technical Specifications — Road and Pavement Works",
+    "expected_page": 1,
+    "category": "clause_lookup"
+  },
+  {
+    "id": "q36",
+    "question": "Show sub-clause 5.2.1 from the Quality Assurance Manual.",
+    "user": "ho@citeroad.dev",
+    "expected_document": "Quality Assurance & Testing Manual",
+    "expected_page": 1,
+    "category": "clause_lookup"
+  },
+  {
+    "id": "q37",
+    "question": "Quote Concession Agreement section 18.4 including any circular amendment.",
+    "user": "eng1@citeroad.dev",
+    "expected_document": "Circular 2025-01: Revised Retention Money & IPC Payment Terms",
+    "expected_page": 1,
+    "category": "amendment"
+  },
+  {
+    "id": "q38",
+    "question": "From Table 5.1 Test frequency per layer, what are the Primary Test, Test Frequency, and Acceptance Criterion for GSB?",
+    "user": "eng1@citeroad.dev",
+    "expected_document": "Quality Assurance & Testing Manual",
+    "expected_page": 1,
+    "category": "table"
+  },
+  {
+    "id": "q39",
+    "question": "From the Test frequency per layer table in the Quality Assurance Manual, what is the Primary Test and Acceptance Criterion for WMM?",
+    "user": "ho@citeroad.dev",
+    "expected_document": "Quality Assurance & Testing Manual",
+    "expected_page": 1,
+    "category": "table"
+  },
+  {
+    "id": "q40",
+    "question": "क्लॉज़ 18.4 के तहत रिटेंशन मनी प्रतिशत और भुगतान प्रमाणन अवधि क्या है?",
+    "user": "eng1@citeroad.dev",
+    "expected_document": "Circular 2025-01: Revised Retention Money & IPC Payment Terms",
+    "expected_page": 1,
+    "category": "amendment"
+  },
+  {
+    "id": "q41",
+    "question": "पैकेज 1 में बॉक्स कल्वर्ट रीइन्फोर्समेंट के लिए न्यूनतम क्लियर कंक्रीट कवर कितना है?",
+    "user": "eng1@citeroad.dev",
+    "expected_document": "Scanned Site Inspection Memo — Package 1 Culvert Cover",
+    "expected_page": 1,
+    "category": "scanned"
+  },
+  {
+    "id": "q42",
+    "question": "क्वालिटी एश्योरेंस मैनुअल की टेबल 5.1 में DBM की टेस्ट फ्रीक्वेंसी क्या है?",
+    "user": "eng1@citeroad.dev",
+    "expected_document": "Quality Assurance & Testing Manual",
+    "expected_page": 1,
+    "category": "table"
+  }
+]

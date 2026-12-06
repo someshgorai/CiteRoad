@@ -1,0 +1,284 @@
+{
+  "project": "NH-48 Six-Laning Bypass Corridor (CiteRoad Sample Corpus)",
+  "generated_at": "2026-12-05T20:11:22.939Z",
+  "total_corpus_documents": 25,
+  "total_corpus_pages": 239,
+  "total_scanned_pages": 2,
+  "documents": [
+    {
+      "filename": "01_concession_agreement.pdf",
+      "title": "Concession Agreement — NH-48 Bypass Corridor",
+      "doc_type": "contract",
+      "issue_date": "2025-01-10",
+      "effective_date": "2025-01-15",
+      "package_code": "all",
+      "seed_role": "corpus",
+      "page_count": 35
+    },
+    {
+      "filename": "02_technical_specifications.pdf",
+      "title": "Technical Specifications — Road and Pavement Works",
+      "doc_type": "spec",
+      "issue_date": "2025-01-12",
+      "effective_date": "2025-01-20",
+      "package_code": "all",
+      "seed_role": "corpus",
+      "page_count": 40
+    },
+    {
+      "filename": "03_quality_assurance_manual.pdf",
+      "title": "Quality Assurance & Testing Manual",
+      "doc_type": "quality_manual",
+      "issue_date": "2025-01-15",
+      "effective_date": "2025-01-20",
+      "package_code": "all",
+      "seed_role": "corpus",
+      "page_count": 20
+    },
+    {
+      "filename": "04_dpr_package_1.pdf",
+      "title": "Detailed Project Report — Package 1 (Km 0+000 to Km 42+500)",
+      "doc_type": "other",
+      "issue_date": "2025-01-18",
+      "effective_date": "2025-01-25",
+      "package_code": "PKG1",
+      "seed_role": "corpus",
+      "page_count": 20
+    },
+    {
+      "filename": "05_dpr_package_2.pdf",
+      "title": "Detailed Project Report — Package 2 (Km 42+500 to Km 88+000)",
+      "doc_type": "other",
+      "issue_date": "2025-01-18",
+      "effective_date": "2025-01-25",
+      "package_code": "PKG2",
+      "seed_role": "corpus",
+      "page_count": 20
+    },
+    {
+      "filename": "06_dpr_package_3.pdf",
+      "title": "Detailed Project Report — Package 3 (Km 88+000 to Km 130+000)",
+      "doc_type": "other",
+      "issue_date": "2025-01-18",
+      "effective_date": "2025-01-25",
+      "package_code": "PKG3",
+      "seed_role": "corpus",
+      "page_count": 20
+    },
+    {
+      "filename": "07_highway_drainage_manual.pdf",
+      "title": "Highway Stormwater Drainage Design Manual",
+      "doc_type": "spec",
+      "issue_date": "2025-02-01",
+      "effective_date": "2025-02-05",
+      "package_code": "all",
+      "seed_role": "corpus",
+      "page_count": 10
+    },
+    {
+      "filename": "08_bridge_structures_spec.pdf",
+      "title": "Bridge and Viaduct Structural Concrete Specification (PKG2)",
+      "doc_type": "spec",
+      "issue_date": "2025-02-01",
+      "effective_date": "2025-02-05",
+      "package_code": "PKG2",
+      "seed_role": "corpus",
+      "page_count": 10
+    },
+    {
+      "filename": "09_safety_audit_guidelines.pdf",
+      "title": "Work Zone Traffic Safety Audit Manual",
+      "doc_type": "quality_manual",
+      "issue_date": "2025-02-01",
+      "effective_date": "2025-02-05",
+      "package_code": "all",
+      "seed_role": "corpus",
+      "page_count": 10
+    },
+    {
+      "filename": "10_environmental_management_plan.pdf",
+      "title": "Environmental Management and Dust Mitigation Plan",
+      "doc_type": "other",
+      "issue_date": "2025-02-01",
+      "effective_date": "2025-02-05",
+      "package_code": "all",
+      "seed_role": "corpus",
+      "page_count": 10
+    },
+    {
+      "filename": "11_circular_01_retention_payment.pdf",
+      "title": "Circular 2025-01: Revised Retention Money & IPC Payment Terms",
+      "doc_type": "circular",
+      "issue_date": "2025-03-20",
+      "effective_date": "2025-04-01",
+      "package_code": "all",
+      "amends_file": "01_concession_agreement.pdf",
+      "amends_clause": "18.4",
+      "seed_role": "corpus",
+      "page_count": 2
+    },
+    {
+      "filename": "12_circular_02_dlp_extension.pdf",
+      "title": "Circular 2025-02: Extended Defect Liability Period",
+      "doc_type": "circular",
+      "issue_date": "2025-05-01",
+      "effective_date": "2025-05-15",
+      "package_code": "all",
+      "amends_file": "01_concession_agreement.pdf",
+      "amends_clause": "13.3",
+      "seed_role": "corpus",
+      "page_count": 2
+    },
+    {
+      "filename": "13_circular_03_dbm_compaction.pdf",
+      "title": "Circular 2025-03: Upgraded Bituminous Compaction Density",
+      "doc_type": "circular",
+      "issue_date": "2025-05-25",
+      "effective_date": "2025-06-01",
+      "package_code": "all",
+      "amends_file": "02_technical_specifications.pdf",
+      "amends_clause": "4.12.3",
+      "seed_role": "corpus",
+      "page_count": 2
+    },
+    {
+      "filename": "14_circular_04_wmm_test_frequency.pdf",
+      "title": "Circular 2025-04: Increased WMM Field Density Test Frequency",
+      "doc_type": "circular",
+      "issue_date": "2025-06-20",
+      "effective_date": "2025-07-01",
+      "package_code": "all",
+      "amends_file": "03_quality_assurance_manual.pdf",
+      "amends_clause": "5.2.1",
+      "seed_role": "corpus",
+      "page_count": 2
+    },
+    {
+      "filename": "15_circular_05_pkg1_bitumen_grade.pdf",
+      "title": "Circular 2025-05: Package 1 Heavy-Axle Bitumen Grade Mandate",
+      "doc_type": "circular",
+      "issue_date": "2025-08-01",
+      "effective_date": "2025-08-10",
+      "package_code": "PKG1",
+      "amends_file": "02_technical_specifications.pdf",
+      "amends_clause": "6.4.2",
+      "seed_role": "corpus",
+      "page_count": 2
+    },
+    {
+      "filename": "16_circular_06_scanned_clearance.pdf",
+      "title": "Circular 2025-06: Forest Clearance Fast-Track Directive (Scanned)",
+      "doc_type": "circular",
+      "issue_date": "2025-08-25",
+      "effective_date": "2025-09-01",
+      "package_code": "all",
+      "amends_file": "01_concession_agreement.pdf",
+      "amends_clause": "9.5",
+      "has_scanned_page": true,
+      "seed_role": "corpus",
+      "page_count": 1
+    },
+    {
+      "filename": "17_mom_kickoff_all.pdf",
+      "title": "Minutes of Kick-Off Review Meeting (All Packages)",
+      "doc_type": "minutes",
+      "issue_date": "2025-01-22",
+      "effective_date": "2025-01-22",
+      "package_code": "all",
+      "seed_role": "corpus",
+      "page_count": 4
+    },
+    {
+      "filename": "18_mom_progress_q1_all.pdf",
+      "title": "Minutes of Q1 Progress Review Meeting (All Packages)",
+      "doc_type": "minutes",
+      "issue_date": "2025-03-30",
+      "effective_date": "2025-03-30",
+      "package_code": "all",
+      "seed_role": "corpus",
+      "page_count": 4
+    },
+    {
+      "filename": "19_mom_safety_review_all.pdf",
+      "title": "Minutes of Monsoon Safety Preparedness Meeting",
+      "doc_type": "minutes",
+      "issue_date": "2025-05-20",
+      "effective_date": "2025-05-20",
+      "package_code": "all",
+      "seed_role": "corpus",
+      "page_count": 4
+    },
+    {
+      "filename": "20_mom_pkg1_alignment.pdf",
+      "title": "Minutes of Package 1 Trumpet Interchange Alignment Meeting",
+      "doc_type": "minutes",
+      "issue_date": "2025-04-12",
+      "effective_date": "2025-04-12",
+      "package_code": "PKG1",
+      "seed_role": "corpus",
+      "page_count": 4
+    },
+    {
+      "filename": "21_mom_pkg2_viaduct_pier.pdf",
+      "title": "Minutes of Package 2 Viaduct Pier Foundation Meeting",
+      "doc_type": "minutes",
+      "issue_date": "2025-04-28",
+      "effective_date": "2025-04-28",
+      "package_code": "PKG2",
+      "seed_role": "corpus",
+      "page_count": 4
+    },
+    {
+      "filename": "22_mom_pkg2_girder_launch.pdf",
+      "title": "Minutes of Package 2 Precast Girder Launching Meeting",
+      "doc_type": "minutes",
+      "issue_date": "2025-06-14",
+      "effective_date": "2025-06-14",
+      "package_code": "PKG2",
+      "seed_role": "corpus",
+      "page_count": 4
+    },
+    {
+      "filename": "23_mom_pkg3_tunnel_ventilation.pdf",
+      "title": "Minutes of Package 3 Tunnel Jet-Fan Ventilation Meeting",
+      "doc_type": "minutes",
+      "issue_date": "2025-07-08",
+      "effective_date": "2025-07-08",
+      "package_code": "PKG3",
+      "seed_role": "corpus",
+      "page_count": 4
+    },
+    {
+      "filename": "24_mom_pkg3_toll_plaza.pdf",
+      "title": "Minutes of Package 3 Hybrid Toll Plaza Design Meeting",
+      "doc_type": "minutes",
+      "issue_date": "2025-07-24",
+      "effective_date": "2025-07-24",
+      "package_code": "PKG3",
+      "seed_role": "corpus",
+      "page_count": 4
+    },
+    {
+      "filename": "25_scanned_site_inspection_memo.pdf",
+      "title": "Scanned Site Inspection Memo — Package 1 Culvert Cover",
+      "doc_type": "other",
+      "issue_date": "2025-07-15",
+      "effective_date": "2025-07-15",
+      "package_code": "PKG1",
+      "has_scanned_page": true,
+      "seed_role": "corpus",
+      "page_count": 1
+    },
+    {
+      "filename": "26_technical_specifications_v2.pdf",
+      "title": "Technical Specifications — Road and Pavement Works (Revision 2)",
+      "doc_type": "spec",
+      "issue_date": "2026-01-15",
+      "effective_date": "2026-02-01",
+      "package_code": "all",
+      "seed_role": "replace_demo",
+      "replaces_file": "02_technical_specifications.pdf",
+      "page_count": 10
+    }
+  ]
+}
