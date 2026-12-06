@@ -1,0 +1,30 @@
+{
+  "name": "citeroad",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CiteRoad — Every answer, cited to the page.",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "test": "npm --workspaces --if-present run test",
+    "test:coverage": "npm --workspace @citeroad/api run test:coverage",
+    "test:integration": "npm --workspace @citeroad/api run test:integration",
+    "eval": "tsx eval/run.ts",
+    "seed": "npm --workspace @citeroad/api run seed",
+    "lint": "eslint . && npm --workspaces --if-present run typecheck",
+    "build": "npm --workspaces --if-present run build"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.22.0",
+    "@types/node": "^20.19.0",
+    "eslint": "^9.22.0",
+    "tsx": "^4.19.4",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.26.0"
+  }
+}
