@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --brand-navy: #0F172A;
+    --brand-blue: #1E3A8A;
+    --brand-amber: #FBBF24;
+  }
+
+  body {
+    background-color: var(--brand-navy);
+    color: #f1f5f9;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--brand-amber);
+    outline-offset: 2px;
+  }
+}
+
+.citeroad-pdf-highlight {
+  background-color: rgba(251, 191, 36, 0.55) !important;
+  color: transparent !important;
+  border-radius: 2px;
+  box-shadow: 0 0 0 2px rgba(251, 191, 36, 0.75);
+}

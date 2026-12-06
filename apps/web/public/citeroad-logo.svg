@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="CiteRoad logo">
+  <rect width="64" height="64" rx="14" fill="#0F172A" />
+  <rect x="3" y="3" width="58" height="58" rx="11" stroke="#1E3A8A" stroke-width="2" />
+  <!-- Road perspective -->
+  <path d="M18 52L27 16H37L46 52H18Z" fill="#1E3A8A" />
+  <path d="M32 20V26M32 31V37M32 42V49" stroke="#FBBF24" stroke-width="3" stroke-linecap="round" />
+  <!-- Citation bookmark badge -->
+  <path d="M40 10H52V28L46 23.5L40 28V10Z" fill="#FBBF24" />
+</svg>
